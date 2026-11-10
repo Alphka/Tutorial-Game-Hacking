@@ -2,8 +2,10 @@
 
 <p align="center">
 	<a href="LICENSE.md">
-		<img alt="License: ISC" src="https://img.shields.io/badge/License-ISC-5271FF?style=for-the-badge">
+		<img alt="License" src="https://img.shields.io/badge/License-ISC-5271FF?style=for-the-badge">
 	</a>
+	<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
+	<img alt="Windows" src="https://img.shields.io/badge/Windows-Win32%20API-0078D6?style=for-the-badge&logo=windows&logoColor=white">
 </p>
 
 Small C++ exercise for Windows that follows a tutorial on process memory: one program holds an integer in memory and prints its address, and a second program overwrites that integer using the Win32 API.
